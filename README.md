@@ -1,79 +1,156 @@
-# Olympics Data Analysis
+# 🏅 Olympics Data Analysis
 
-A Streamlit-based exploratory data analysis project on the historical Olympics dataset.
+An interactive **Olympics Data Analysis Web Application** built using Python, Pandas, Plotly, Seaborn, and Streamlit.
 
-## 1. Project structure
+The application analyzes **120 years of Olympic history** and allows users to explore medal statistics, country-wise performance, athlete performance, sports trends, and other insights through interactive visualizations.
+
+## 🚀 Live Demo
+
+👉 **[Open the Olympics Data Analysis Web App](https://olympicsdataanalysis-ewenm7eewgsbz8mceatqwh.streamlit.app/)**
+
+---
+
+## 📌 Project Overview
+
+The Olympics dataset contains historical information about athletes, countries, sports, events, Olympic Games, and medals.
+
+This project takes the raw Olympic data, performs data preprocessing and transformation, and presents the resulting analysis through an interactive Streamlit web application.
+
+The application is divided into four major analysis sections:
+
+- 🏅 Overall Analysis
+- 🌍 Country Analysis
+- 🏃 Sports Analysis
+- 👤 Athlete Analysis
+
+It also provides an interactive **Medal Tally** section for exploring medal counts across different years and countries.
+
+---
+
+## ✨ Features
+
+### 🏅 Medal Tally
+
+The Medal Tally section allows users to:
+
+- View the overall medal tally
+- Select a specific Olympic year
+- Select a specific country
+- Compare Gold, Silver, and Bronze medals
+- Explore country-wise medal performance
+
+---
+
+### 📊 Overall Analysis
+
+The Overall Analysis section provides insights into the complete Olympic dataset.
+
+It includes:
+
+- Number of Olympic editions
+- Participating nations
+- Number of sports and events
+- Athlete participation trends
+- Male vs Female participation
+- Most successful athletes
+- Age distribution of athletes
+- Medal distribution
+- Other overall Olympic statistics
+
+---
+
+### 🌍 Country Analysis
+
+The Country Analysis section allows users to select a country and explore its Olympic performance.
+
+It includes:
+
+- Medal performance over the years
+- Gold, Silver, and Bronze medal trends
+- Participation trends
+- Country-wise performance
+- Historical Olympic performance
+
+---
+
+### 🏃 Sports Analysis
+
+The Sports Analysis section provides insights into different Olympic sports.
+
+Users can explore:
+
+- Sports participation trends
+- Athlete participation
+- Medal distribution
+- Age distribution
+- Performance across different Olympic editions
+
+---
+
+### 👤 Athlete Analysis
+
+The Athlete Analysis section focuses on individual athlete performance.
+
+It provides insights such as:
+
+- Athlete participation
+- Medal-winning athletes
+- Age distribution
+- Gold, Silver, and Bronze medal performance
+- Athlete performance across Olympic Games
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Language
+
+- Python
+
+### Data Analysis
+
+- Pandas
+- NumPy
+
+### Data Visualization
+
+- Plotly
+- Seaborn
+- Matplotlib
+
+### Web Application
+
+- Streamlit
+
+### Development
+
+- PyCharm
+- Jupyter Notebook
+- Git
+- GitHub
+- Git LFS
+
+### Deployment
+
+- Streamlit Community Cloud
+
+---
+
+## 📂 Project Structure
 
 ```text
-olympics_analysis/
+Olympics_Data_Analysis/
+│
+├── data/
+│   ├── athlete_events.csv
+│   └── noc_regions.csv
+│
 ├── app.py
 ├── helper.py
 ├── preprocessor.py
 ├── requirements.txt
-├── README.md
-└── data/
-    ├── athlete_events.csv
-    └── noc_regions.csv
-```
-
-## 2. Dataset
-
-Use the "120 Years of Olympic History: Athletes and Results" dataset.
-
-You need these two files:
-
-- `athlete_events.csv`
-- `noc_regions.csv`
-
-Put both files inside the `data/` folder.
-
-## 3. Windows setup
-
-Open Command Prompt / PowerShell in the `olympics_analysis` folder.
-
-Create a virtual environment:
-
-```powershell
-python -m venv venv
-```
-
-Activate it:
-
-```powershell
-venv\Scripts\activate
-```
-
-Install packages:
-
-```powershell
-pip install -r requirements.txt
-```
-
-Run the application:
-
-```powershell
-streamlit run app.py
-```
-
-The browser will open the Streamlit application.
-
-## 4. VS Code
-
-1. Open the `olympics_analysis` folder in VS Code.
-2. Open Terminal.
-3. Run the virtual-environment commands above.
-4. Make sure the Python interpreter is the one from `venv`.
-5. Run:
-
-```powershell
-streamlit run app.py
-```
-
-## 5. What the app contains
-
-- Medal Tally
-- Overall Analysis
-- Country-wise Analysis
-- Athlete-wise Analysis
-
-The application preprocesses the dataset by keeping Summer Olympics, merging NOC-to-region data, removing duplicate records and creating medal indicator columns.
+├── Procfile
+├── setup.sh
+├── .gitignore
+├── .gitattributes
+└── README.md
