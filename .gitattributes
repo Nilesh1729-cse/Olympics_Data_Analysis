@@ -1,0 +1,2 @@
+data/athlete_events.csv filter=lfs diff=lfs merge=lfs -text
+data/noc_regions.csv filter=lfs diff=lfs merge=lfs -text
